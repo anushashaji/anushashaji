@@ -1,16 +1,39 @@
-## Hi there 👋
+# 👋 Hi, I'm Anusha M K
 
-<!--
-**anushashaji/anushashaji** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Student | 💻 Cybersecurity Enthusiast | 🌐 Networking Learner  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧑‍💻 About Me
+- 🔐 Interested in **Cyber Security & Ethical Hacking**
+- 🌱 Currently learning **Linux, Nmap, Web Security**
+- 🧠 Exploring **OWASP Top 10 & Penetration Testing**
+- ⚡ Love solving **CTF challenges & security labs**
+- 🎯 Goal: Become a **Cybersecurity Expert**
+
+---
+
+## 🛠️ Skills & Tools
+
+### 💻 Programming & Scripting
+- Python 🐍
+- Bash 🖥️
+
+### 🔐 Cybersecurity Tools
+- Nmap
+- Metasploit (MSF Console)
+- Gobuster
+- Burp Suite
+
+### 🐧 Operating Systems
+- Linux (Kali Linux, Ubuntu)
+
+---
+
+## 📚 Currently Learning
+- Web Application Security
+- Network Scanning Techniques
+- Exploitation Basics
+- Directory Brute Forcing
+
+---
